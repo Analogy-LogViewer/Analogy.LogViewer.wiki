@@ -3,8 +3,7 @@ Welcome to the Analogy log viewer wiki
 ## FAQ
 ### How to use the repository?
 
-Analogy Log viewer is extendable log viewer. To add your own implementation you need to implemented the following interfaces (from Analogy.Interfaces.dll):
-![Interfaces Highlevel](Assets/Analogy.Interfaces.highlevel.png)
+Analogy Log viewer is extendable log viewer. To add your own implementation you need to implemented the following interfaces (from Analogy.Interfaces.dll)
 
 - IAnalogyFactory: this is the primary interface. It contains the following:
   - Title: The name of the Data Provider.
@@ -14,9 +13,7 @@ Analogy Log viewer is extendable log viewer. To add your own implementation you 
   - DataProviders: List of data providers (offline and online/realtime providers).
   - Actions: List of actions to performs from the ui (Good for creating user settings and other action like opening forms or other ui elements).
 
-- IAnalogyDataProvider: the interface for reading offline logs files and online logs:
-![Interfaces Highlevel](Assets/Analogy.Interfaces.Providers.png)
-
+- IAnalogyDataProvider: the interface for reading offline logs files and online logs.
 
 
 ### What are the dependencies?
